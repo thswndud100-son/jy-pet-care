@@ -147,3 +147,15 @@
     countEl.textContent = String(foods.length);
   }
 })();
+
+/* Cloudflare Web Analytics (무료 방문자 통계) */
+(function () {
+  try {
+    if (document.querySelector('script[data-cf-beacon]')) return;
+    var s = document.createElement('script');
+    s.type = 'module';
+    s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    s.setAttribute('data-cf-beacon', JSON.stringify({ token: 'ed5a7556d07b4b52bb3a72f8d33f4ff8' }));
+    document.head.appendChild(s);
+  } catch (e) {}
+})();
