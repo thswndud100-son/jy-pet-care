@@ -377,7 +377,7 @@
         status: { dog: TOXIC, cat: TOXIC },
         summary: 'Theobromine and caffeine — about 2.3 mg per gram of milk chocolate.',
         detail: 'Dogs and cats clear theobromine very slowly. Darker and more bitter chocolate has far more, so check the type and the weight eaten.',
-        link: null,
+        link: 'can-dogs-eat-chocolate.html',
         dose: { mode: 'mgkg', mgPerG: 2.3, mild: 20, severe: 40, critical: 60, pieceG: 8, pieceName: 'squares', amountUnit: 'g', amountHint: 'One standard square ≈ 8 g. A fun-size bar ≈ 15–20 g.' }
       },
       {
@@ -386,7 +386,7 @@
         status: { dog: TOXIC, cat: TOXIC },
         summary: 'Roughly twice the theobromine of milk chocolate — about 5.5 mg per gram.',
         detail: 'Dark, semi-sweet and bitter-sweet chocolate are much more dangerous than milk chocolate. Even a few squares can be a problem for a small dog.',
-        link: null,
+        link: 'can-dogs-eat-chocolate.html',
         dose: { mode: 'mgkg', mgPerG: 5.5, mild: 20, severe: 40, critical: 60, pieceG: 8, pieceName: 'squares', amountUnit: 'g', amountHint: 'One standard square ≈ 8 g; 1/4 cup chips ≈ 45 g.' }
       },
       {
@@ -395,7 +395,7 @@
         status: { dog: TOXIC, cat: TOXIC },
         summary: 'Unsweetened baking chocolate is about 16 mg per gram — small amounts are emergencies.',
         detail: 'Baking chocolate is one of the most concentrated forms. A single 1-oz square can make a small dog severely ill.',
-        link: null,
+        link: 'can-dogs-eat-chocolate.html',
         dose: { mode: 'mgkg', mgPerG: 16, mild: 20, severe: 40, critical: 60, pieceG: 28, pieceName: '1-oz squares', amountUnit: 'g', amountHint: 'One baking square ≈ 28 g (1 oz).' }
       },
       {
@@ -404,7 +404,7 @@
         status: { dog: TOXIC, cat: TOXIC },
         summary: 'Unsweetened cocoa powder is about 25 mg of theobromine per gram — keep it away.',
         detail: 'A spoonful of cocoa powder can deliver as much theobromine as several squares of dark chocolate. Cocoa mulch in gardens is also dangerous.',
-        link: null,
+        link: 'can-dogs-eat-chocolate.html',
         dose: { mode: 'mgkg', mgPerG: 25, mild: 20, severe: 40, critical: 60, pieceG: 3, pieceName: 'teaspoons', amountUnit: 'g', amountHint: 'One teaspoon of cocoa powder ≈ 3 g.' }
       },
       {
@@ -413,7 +413,7 @@
         status: { dog: CAUTION, cat: CAUTION },
         summary: 'Very little theobromine, but lots of fat and sugar — still not a treat.',
         detail: 'White chocolate has only trace theobromine, so the main risks are an upset stomach, pancreatitis from fat, and sugar. Check the label for xylitol in sugar-free varieties, which is toxic.',
-        link: null,
+        link: 'can-dogs-eat-chocolate.html',
         limit: null,
         limitNote: 'No safe portion to recommend — small amounts cause stomach upset, large amounts are a vet call.'
       },
