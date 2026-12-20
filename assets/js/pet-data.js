@@ -393,19 +393,19 @@
         id: 'chocolate-bakers', name: 'Baking chocolate', group: 'Toxic foods & sweets',
         aliases: ['chocolate', 'unsweetened chocolate', 'baker\u2019s chocolate'],
         status: { dog: TOXIC, cat: TOXIC },
-        summary: 'Unsweetened baking chocolate is about 16 mg per gram — small amounts are emergencies.',
+        summary: 'Unsweetened baking chocolate is about 15.5 mg per gram — small amounts are emergencies.',
         detail: 'Baking chocolate is one of the most concentrated forms. A single 1-oz square can make a small dog severely ill.',
         link: 'can-dogs-eat-chocolate.html',
-        dose: { mode: 'mgkg', mgPerG: 16, mild: 20, severe: 40, critical: 60, pieceG: 28, pieceName: '1-oz squares', amountUnit: 'g', amountHint: 'One baking square ≈ 28 g (1 oz).' }
+        dose: { mode: 'mgkg', mgPerG: 15.5, mild: 20, severe: 40, critical: 60, pieceG: 28, pieceName: '1-oz squares', amountUnit: 'g', amountHint: 'One baking square ≈ 28 g (1 oz).' }
       },
       {
         id: 'cocoa-powder', name: 'Cocoa powder', group: 'Toxic foods & sweets',
         aliases: ['chocolate', 'cocoa', 'cacao'],
         status: { dog: TOXIC, cat: TOXIC },
-        summary: 'Unsweetened cocoa powder is about 25 mg of theobromine per gram — keep it away.',
+        summary: 'Unsweetened cocoa powder is about 28.5 mg of theobromine per gram — keep it away.',
         detail: 'A spoonful of cocoa powder can deliver as much theobromine as several squares of dark chocolate. Cocoa mulch in gardens is also dangerous.',
         link: 'can-dogs-eat-chocolate.html',
-        dose: { mode: 'mgkg', mgPerG: 25, mild: 20, severe: 40, critical: 60, pieceG: 3, pieceName: 'teaspoons', amountUnit: 'g', amountHint: 'One teaspoon of cocoa powder ≈ 3 g.' }
+        dose: { mode: 'mgkg', mgPerG: 28.5, mild: 20, severe: 40, critical: 60, pieceG: 3, pieceName: 'teaspoons', amountUnit: 'g', amountHint: 'One teaspoon of cocoa powder ≈ 3 g.' }
       },
       {
         id: 'chocolate-white', name: 'White chocolate', group: 'Toxic foods & sweets',
