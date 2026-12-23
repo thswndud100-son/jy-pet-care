@@ -218,7 +218,7 @@
         }
         var shownDose = perKg >= 100 ? Math.round(perKg) : perKg >= 10 ? Math.round(perKg * 10) / 10 : Math.round(perKg * 100) / 100;
         if (perKg < mild) {
-          cls = 'ok';
+          cls = 'warn';
           verdict = 'below the usual threshold for mild signs (' + mild + ' ' + unitTxt + ') \u2014 but any amount of ' +
             food.name.toLowerCase() + ' still warrants a call to your vet, because pets vary.';
         } else if (perKg < severe) {
