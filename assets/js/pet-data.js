@@ -434,8 +434,8 @@
         detail: 'Cooking does not destroy the toxin, and onion powder is more concentrated. Cats are more sensitive than dogs. Signs such as weakness, pale gums or dark urine can take 1–5 days to appear.',
         link: 'can-dogs-eat-onions-and-garlic.html',
         dose: {
-          dog: { mode: 'gkg', mild: 15, severe: 30, pieceG: 10, pieceName: 'tbsp chopped', amountUnit: 'g', amountHint: '1 tbsp chopped onion ≈ 10 g; 1 tsp onion powder ≈ 2.5 g.' },
-          cat: { mode: 'gkg', mild: 5, severe: 15, pieceG: 10, pieceName: 'tbsp chopped', amountUnit: 'g', amountHint: '1 tbsp chopped onion ≈ 10 g; 1 tsp onion powder ≈ 2.5 g.' }
+          dog: { mode: 'gkg', mild: 15, severe: 30, pieceG: 10, pieceName: 'tbsp chopped', amountUnit: 'g', amountHint: 'Fresh onion only: 1 tbsp chopped ≈ 10 g. Powder, flakes and soup mix are far more concentrated, so do not use this estimate for them. Call your vet now.' },
+          cat: { mode: 'gkg', mild: 5, severe: 15, pieceG: 10, pieceName: 'tbsp chopped', amountUnit: 'g', amountHint: 'Fresh onion only: 1 tbsp chopped ≈ 10 g. Powder, flakes and soup mix are far more concentrated, so do not use this estimate for them. Call your vet now.' }
         }
       },
       {
@@ -446,8 +446,8 @@
         detail: 'Raw, cooked, dried or powdered garlic all harm red blood cells. Repeated small amounts in homemade meals can cause anemia, so check treats and broths for garlic too.',
         link: 'can-dogs-eat-onions-and-garlic.html',
         dose: {
-          dog: { mode: 'gkg', mild: 5, severe: 15, pieceG: 3, pieceName: 'cloves', amountUnit: 'g', amountHint: '1 clove ≈ 3 g; 1 tsp garlic powder ≈ 3 g.' },
-          cat: { mode: 'gkg', mild: 1, severe: 5, pieceG: 3, pieceName: 'cloves', amountUnit: 'g', amountHint: '1 clove ≈ 3 g; cats are especially sensitive.' }
+          dog: { mode: 'gkg', mild: 5, severe: 15, pieceG: 3, pieceName: 'cloves', amountUnit: 'g', amountHint: 'Fresh garlic: 1 clove ≈ 3 g. Garlic powder is far stronger: 1 tsp ≈ 8 cloves, so enter 24 g per teaspoon.' },
+          cat: { mode: 'gkg', mild: 1, severe: 5, pieceG: 3, pieceName: 'cloves', amountUnit: 'g', amountHint: 'Fresh garlic: 1 clove ≈ 3 g. Garlic powder is far stronger: 1 tsp ≈ 8 cloves, so enter 24 g per teaspoon.' }
         }
       },
       {
