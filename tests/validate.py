@@ -241,6 +241,10 @@ def main():
     pages = check_pages(host)
     check_sitemap(pages, host)
     try:
+        ET.parse(ROOT / "feed.xml")
+    except (OSError, ET.ParseError) as e:
+        err(f"feed.xml parse error: {e}")
+    try:
         check_calculators()
     except AssertionError as e:
         err(f"calculator fixed case failed: {e}")
