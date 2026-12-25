@@ -420,11 +420,12 @@
       {
         id: 'xylitol', name: 'Xylitol', group: 'Toxic foods & sweets',
         aliases: ['birch sugar', 'sugar-free', 'sugar alcohol', 'e967', 'sugar-free gum', 'gum', 'mints'],
-        status: { dog: TOXIC, cat: TOXIC },
-        summary: 'Even a tiny amount can crash blood sugar within 30 minutes; larger amounts cause liver failure.',
+        status: { dog: TOXIC, cat: CAUTION },
+        summary: 'In dogs, a small amount can crash blood sugar within 30 minutes, and larger amounts can cause liver failure.',
         detail: 'Xylitol hides in sugar-free gum, mints, candies, some peanut butters, baked goods, toothpaste, mouthwash, vitamins and nasal sprays. On labels look for xylitol, birch sugar, birch bark extract or E967. Keep all of it out of reach.',
         link: null,
-        dose: { mode: 'gkg', mild: 0.1, severe: 0.5, pieceG: 0.3, pieceName: 'pieces of gum', amountUnit: 'g', amountHint: '1 piece of sugar-free gum ≈ 0.3–1 g xylitol; 1 sugar-free mint ≈ 0.05–0.2 g.' }
+        dose: { mode: 'gkg', mild: 0.1, severe: 0.5, pieceG: 1, pieceName: 'pieces of gum', amountUnit: 'g', amountHint: 'Enter grams of xylitol, not grams of gum. One piece of gum or one mint can contain about 0.2–1 g; the estimate above assumes 1 g to be safe.' },
+        catAnyNote: 'Xylitol poisoning has been reported in dogs, not cats. Still keep sugar-free products away from cats and call your vet if yours ate some.'
       },
       {
         id: 'onion', name: 'Onion', group: 'Toxic foods & sweets',
@@ -511,11 +512,11 @@
         id: 'nutmeg', name: 'Nutmeg', group: 'Toxic foods & sweets',
         aliases: [],
         status: { dog: TOXIC, cat: TOXIC },
-        summary: 'Nutmeg contains myristicin — as little as a teaspoon can cause tremors and seizures.',
+        summary: 'Nutmeg contains myristicin. A lick or a bite of a spiced cookie is unlikely to cause harm, but a large amount can be serious.',
         detail: 'Pumpkin spice mixes, eggnog and holiday baked goods are common sources. Keep spice jars closed and call your vet if your pet ate nutmeg.',
         link: null,
         anyDose: true,
-        anyNote: 'Even small amounts (about 1 teaspoon) can cause tremors and seizures.'
+        anyNote: 'No exact toxic dose is established. Large amounts can cause disorientation, a fast heart rate, belly pain and possibly seizures, so call your vet with the amount eaten.'
       },
 
       /* ---------------- Plants ---------------- */
@@ -554,7 +555,7 @@
         id: 'aloe', name: 'Aloe vera', group: 'Plants',
         aliases: ['aloe'],
         status: { dog: TOXIC, cat: TOXIC },
-        summary: 'The gel and sap cause vomiting, diarrhea and red urine.',
+        summary: 'Compounds in the leaves can cause vomiting and red-colored urine.',
         detail: 'The latex compounds in the leaves irritate the digestive tract. Keep potted aloe out of reach; if your pet chewed a leaf, call your vet.',
         link: null,
         anyDose: true,
